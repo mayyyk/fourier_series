@@ -6,7 +6,7 @@
 
 ## 📸 Demo
 
-
+[streamlit-app-2026-01-18-13-15-04.webm](https://github.com/user-attachments/assets/f9306a6b-e462-4fee-a1b5-7d408a131e03)
 
 ---
 
